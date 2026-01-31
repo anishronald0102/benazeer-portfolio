@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B Benazeer Banu | GenAI Engineer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#6366f1',
+                        secondary: '#a855f7',
+                        accent: '#ec4899',
+                        dark: '#0f172a',
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .skill-tag {
+            transition: all 0.3s ease;
+        }
+        .skill-tag:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.4);
+        }
+        .timeline-line {
+            background: linear-gradient(to bottom, #6366f1, #a855f7, #ec4899);
+        }
+    </style>
+</head>
+<body class="bg-dark text-gray-100 font-sans overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="font-display font-bold text-xl tracking-tight">
+                    <span class="gradient-text">B Benazeer Banu</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="hover:text-primary transition-colors">About</a>
+                    <a href="#experience" class="hover:text-primary transition-colors">Experience</a>
+                    <a href="#skills" class="hover:text-primary transition-colors">Skills</a>
+                    <a href="#education" class="hover:text-primary transition-colors">Education</a>
+                    <a href="#contact" class="hover:text-primary transition-colors">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center pt-16 overflow-hidden">
+        <!-- Animated Background -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-primary/30 rounded-full blur-3xl animate-pulse-slow"></div>
+            <div class="absolute bottom-20 right-10 w-96 h-96 bg-secondary/30 rounded-full blur-3xl animate-pulse-slow" style="animation-delay: 2s;"></div>
+            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-accent/20 rounded-full blur-3xl animate-pulse-slow" style="animation-delay: 4s;"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-block mb-4 px-4 py-1 rounded-full glass text-sm font-medium text-primary border border-primary/20">
+                <i class="fas fa-robot mr-2"></i>Generative AI Engineer
+            </div>
+            <h1 class="font-display text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                Crafting Intelligence with <br>
+                <span class="gradient-text">Transformers & LLMs</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-400 max-w-3xl mx-auto mb-10 leading-relaxed">
+                Results-driven Gen-AI professional with 2 years of hands-on experience in NLP, Deep Learning, and Transformer architectures. Specializing in building production-ready AI solutions.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#contact" class="px-8 py-4 bg-gradient-to-r from-primary to-secondary rounded-full font-semibold hover:shadow-lg hover:shadow-primary/50 transition-all transform hover:scale-105">
+                    Get In Touch
+                </a>
+                <a href="#experience" class="px-8 py-4 glass rounded-full font-semibold hover:bg-white/10 transition-all border border-white/20">
+                    View Experience
+                </a>
+            </div>
+            
+            <!-- Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-20 max-w-4xl mx-auto">
+                <div class="glass rounded-2xl p-6 text-center">
+                    <div class="text-3xl font-bold text-primary mb-1">2+</div>
+                    <div class="text-sm text-gray-400">Years Experience</div>
+                </div>
+                <div class="glass rounded-2xl p-6 text-center">
+                    <div class="text-3xl font-bold text-secondary mb-1">GenAI</div>
+                    <div class="text-sm text-gray-400">Specialization</div>
+                </div>
+                <div class="glass rounded-2xl p-6 text-center">
+                    <div class="text-3xl font-bold text-accent mb-1">NLP</div>
+                    <div class="text-sm text-gray-400">Core Expertise</div>
+                </div>
+                <div class="glass rounded-2xl p-6 text-center">
+                    <div class="text-3xl font-bold text-primary mb-1">Cloud</div>
+                    <div class="text-sm text-gray-400">AWS Certified</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-r from-primary to-secondary rounded-3xl transform rotate-3 opacity-20"></div>
+                    <div class="relative glass rounded-3xl p-8 border border-white/10">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 rounded-full bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-2xl font-bold">
+                                BB
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="font-display font-bold text-xl">B Benazeer Banu</h3>
+                                <p class="text-gray-400">GenAI Engineer</p>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-center text-gray-300">
+                                <i class="fas fa-envelope w-6 text-primary"></i>
+                                <span>benazeerbanu14@gmail.com</span>
+                            </div>
+                            <div class="flex items-center text-gray-300">
+                                <i class="fas fa-phone w-6 text-primary"></i>
+                                <span>+91 9626366034</span>
+                            </div>
+                            <div class="flex items-center text-gray-300">
+                                <i class="fas fa-map-marker-alt w-6 text-primary"></i>
+                                <span>Chennai, India</span>
+                            </div>
+                            <div class="flex items-center text-gray-300">
+                                <i class="fas fa-building w-6 text-primary"></i>
+                                <span>WNS Global Solutions</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="font-display text-4xl font-bold mb-6">About Me</h2>
+                    <p class="text-gray-400 text-lg leading-relaxed mb-6">
+                        I am a passionate Generative AI professional specializing in developing and deploying cutting-edge AI models. With expertise in <span class="text-primary font-semibold">Natural Language Processing</span> and <span class="text-secondary font-semibold">Machine Learning</span>, I leverage tools like TensorFlow, PyTorch, and transformer-based architectures (GPT, BERT) to drive innovative solutions.
+                    </p>
+                    <p class="text-gray-400 text-lg leading-relaxed mb-6">
+                        My focus areas include data preprocessing, model training, optimization for real-world applications, and improving algorithm efficiency and scalability. I excel at collaborating with cross-functional teams to deliver impactful AI-driven products.
+                    </p>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 rounded-full glass text-sm border border-primary/30 text-primary">Problem Solver</span>
+                        <span class="px-4 py-2 rounded-full glass text-sm border border-secondary/30 text-secondary">Analytical Thinker</span>
+                        <span class="px-4 py-2 rounded-full glass text-sm border border-accent/30 text-accent">Team Collaborator</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-black/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-4xl font-bold mb-4">Professional Experience</h2>
+                <p class="text-gray-400">My journey in Generative AI</p>
+            </div>
+
+            <div class="relative">
+                <!-- Timeline Line -->
+                <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 h-full w-1 timeline-line rounded-full"></div>
+
+                <!-- Experience Item -->
+                <div class="relative mb-12">
+                    <div class="md:flex items-center justify-between">
+                        <div class="md:w-5/12 md:text-right mb-4 md:mb-0">
+                            <div class="glass rounded-2xl p-6 border border-white/10 hover:border-primary/50 transition-all">
+                                <span class="text-primary font-semibold text-sm">Jan 2024 - Present</span>
+                                <h3 class="font-display text-xl font-bold mt-2">GenAI Engineer</h3>
+                                <p class="text-gray-400 mb-4">WNS Global Solutions</p>
+                                <p class="text-sm text-gray-500">Chennai, India</p>
+                            </div>
+                        </div>
+                        
+                        <div class="hidden md:flex absolute left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full bg-gradient-to-r from-primary to-secondary items-center justify-center border-4 border-dark z-10">
+                            <i class="fas fa-briefcase text-white text-sm"></i>
+                        </div>
+
+                        <div class="md:w-5/12">
+                            <div class="glass rounded-2xl p-6 border border-white/10">
+                                <h4 class="font-display font-bold text-lg mb-3 text-secondary">Financial Report Summarization</h4>
+                                <ul class="space-y-2 text-gray-400 text-sm">
+                                    <li class="flex items-start">
+                                        <i class="fas fa-check-circle text-primary mt-1 mr-2 text-xs"></i>
+                                        <span>Built Transformer-based summarization models using BERT/GPT architectures</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-check-circle text-primary mt-1 mr-2 text-xs"></i>
+                                        <span>Fine-tuned Hugging Face models on domain-specific financial datasets</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-check-circle text-primary mt-1 mr-2 text-xs"></i>
+                                        <span>Implemented text classification and keyword extraction for financial metrics</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-check-circle text-primary mt-1 mr-2 text-xs"></i>
+                                        <span>Optimized training workflows with GPU acceleration and hyperparameter tuning</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-check-circle text-primary mt-1 mr-2 text-xs"></i>
+                                        <span>Achieved high precision, recall, ROUGE, and F1-scores on summarization tasks</span>
+                                    </li>
+                                </ul>
+                                <div class="mt-4 flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 rounded-full bg-primary/20 text-primary text-xs">PyTorch</span>
+                                    <span class="px-3 py-1 rounded-full bg-secondary/20 text-secondary text-xs">Transformers</span>
+                                    <span class="px-3 py-1 rounded-full bg-accent/20 text-accent text-xs">NLP</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-4xl font-bold mb-4">Technical Arsenal</h2>
+                <p class="text-gray-400">Technologies and tools I work with</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Programming -->
+                <div class="glass rounded-2xl p-6 border border-white/10 hover:border-primary/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-code text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl mb-4">Programming & ML</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">Python</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">Machine Learning</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">Deep Learning</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">NLP</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">XGBoost</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">Lasso/Ridge</span>
+                    </div>
+                </div>
+
+                <!-- Frameworks -->
+                <div class="glass rounded-2xl p-6 border border-white/10 hover:border-secondary/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-secondary/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-brain text-secondary text-xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl mb-4">Deep Learning Frameworks</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">TensorFlow</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">PyTorch</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">Hugging Face</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">GAN</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">VAE</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">Model Optimization</span>
+                    </div>
+                </div>
+
+                <!-- GenAI -->
+                <div class="glass rounded-2xl p-6 border border-white/10 hover:border-accent/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-accent/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-robot text-accent text-xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl mb-4">GenAI & LLMs</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">Transformers</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">GPT</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">BERT</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">T5</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">LLaMA</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">RAG</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">Prompt Engineering</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">Fine-Tuning</span>
+                    </div>
+                </div>
+
+                <!-- Vector Search & MLOps -->
+                <div class="glass rounded-2xl p-6 border border-white/10 hover:border-primary/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-server text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl mb-4">Vector Search & MLOps</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">Pinecone</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">Vector Databases</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">LangChain</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">Docker</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">FastAPI</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">AWS SageMaker</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">AWS Bedrock</span>
+                    </div>
+                </div>
+
+                <!-- Traditional ML -->
+                <div class="glass rounded-2xl p-6 border border-white/10 hover:border-secondary/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-secondary/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-project-diagram text-secondary text-xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl mb-4">Algorithms</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">K-Means</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">KNN</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">CNN</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">Regularization</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">Evaluation Metrics</span>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="glass rounded-2xl p-6 border border-white/10 hover:border-accent/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-accent/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-users text-accent text-xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl mb-4">Soft Skills</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">Problem Solving</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">Analytical Thinking</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">Team Collaboration</span>
+                        <span class="skill-tag px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm">Documentation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 bg-black/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-4xl font-bold mb-4">Education</h2>
+                <p class="text-gray-400">Academic background</p>
+            </div>
+
+            <div class="max-w-3xl mx-auto">
+                <div class="glass rounded-2xl p-8 border border-white/10 relative overflow-hidden group hover:border-primary/50 transition-all">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-primary/20 to-secondary/20 rounded-full blur-3xl -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-700"></div>
+                    
+                    <div class="relative z-10 flex flex-col md:flex-row items-start md:items-center gap-6">
+                        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-2xl">
+                            <i class="fas fa-graduation-cap text-white"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex flex-col md:flex-row md:items-center justify-between mb-2">
+                                <h3 class="font-display text-2xl font-bold">Master of Computer Applications (MCA)</h3>
+                                <span class="text-primary font-semibold mt-2 md:mt-0">2022 - 2024</span>
+                            </div>
+                            <p class="text-gray-400 text-lg mb-2">B.S. Abdur Rahman Crescent Institute of Science and Technology</p>
+                            <p class="text-gray-500 text-sm">Specialized in Artificial Intelligence and Machine Learning</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="font-display text-4xl font-bold mb-4">Let's Build Something Amazing</h2>
+            <p class="text-gray-400 mb-12">Open to opportunities in Generative AI, NLP, and Machine Learning</p>
+
+            <div class="grid md:grid-cols-3 gap-6 mb-12">
+                <a href="mailto:benazeerbanu14@gmail.com" class="glass rounded-2xl p-6 border border-white/10 hover:border-primary/50 transition-all group">
+                    <div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-envelope text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-1">Email</h3>
+                    <p class="text-gray-400 text-sm">benazeerbanu14@gmail.com</p>
+                </a>
+
+                <a href="tel:+919626366034" class="glass rounded-2xl p-6 border border-white/10 hover:border-secondary/50 transition-all group">
+                    <div class="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-phone text-secondary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-1">Phone</h3>
+                    <p class="text-gray-400 text-sm">+91 9626366034</p>
+                </a>
+
+                <div class="glass rounded-2xl p-6 border border-white/10 hover:border-accent/50 transition-all group">
+                    <div class="w-12 h-12 rounded-full bg-accent/20 flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-map-marker-alt text-accent text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-1">Location</h3>
+                    <p class="text-gray-400 text-sm">Chennai, India</p>
+                </div>
+            </div>
+
+            <div class="glass rounded-3xl p-8 border border-white/10 inline-block">
+                <p class="text-gray-400 mb-4">Currently working at</p>
+                <div class="flex items-center justify-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+                        <i class="fas fa-building text-white"></i>
+                    </div>
+                    <span class="font-display text-xl font-bold">WNS Global Solutions</span>
+                </div>
+                <p class="text-sm text-gray-500 mt-2">GenAI Engineer • Jan 2024 - Present</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-8 mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <div class="font-display font-bold text-xl gradient-text mb-4 md:mb-0">
+                B Benazeer Banu
+            </div>
+            <div class="text-gray-500 text-sm">
+                © 2024 Generative AI Engineer. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = "1";
+                    entry.target.style.transform = "translateY(0)";
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards
+        document.querySelectorAll('.glass').forEach((el, index) => {
+            el.style.opacity = "0";
+            el.style.transform = "translateY(20px)";
+            el.style.transition = `all 0.6s ease ${index * 0.1}s`;
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
